@@ -24,4 +24,4 @@ requests==2.34.2
 tomlkit==0.15.3
 types-requests==2.33.0.20261030
 typing_extensions==4.16.0
-urllib3==2.8.0
+urllib3==2.8.1
